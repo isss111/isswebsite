@@ -140,6 +140,8 @@ figure.portrait img { max-width: 360px; }
   margin: 48px 0 8px;
 }
 .events h2 + h3 { margin-top: 8px; }
+.events .caption + h3 { margin-top: 28px; }
+.events .caption time { white-space: nowrap; }
 .talks + .events { margin-top: 56px; }
 
 .talks + p { margin-top: 40px; }
