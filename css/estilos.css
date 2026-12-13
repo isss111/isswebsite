@@ -151,6 +151,9 @@ figure.portrait img { max-width: 360px; }
 .essay ul li { margin: 6px 0; }
 .essay ul + p { margin-top: 32px; }
 .sources { font-size: 13px; color: var(--muted); }
+.shelf h3 { font-size: 14px; color: var(--text); margin: 28px 0 6px; }
+.shelf h2 + p + h3 { margin-top: 20px; }
+.shelf ul + p { margin-top: 12px; }
 h2.section-break { margin-top: 72px; padding-top: 32px; border-top: 1px solid #e5e5e5; }
 
 .dispatch { margin-top: 40px; }
