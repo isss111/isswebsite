@@ -1,10 +1,78 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 <url><loc>https://inessilva.me/</loc><lastmod>2026-12-02T00:00:00Z</lastmod></url>
 <url><loc>https://inessilva.me/bookshelf.html</loc><lastmod>2026-12-29T12:00:00Z</lastmod></url>
 <url><loc>https://inessilva.me/womens-health.html</loc><lastmod>2026-12-29T12:00:00Z</lastmod></url>
 <url><loc>https://inessilva.me/articles.html</loc><lastmod>2026-12-29T12:00:00Z</lastmod></url>
-<url><loc>https://inessilva.me/speaking</loc><lastmod>2026-12-13T12:00:00Z</lastmod></url>
+<url>
+  <loc>https://inessilva.me/speaking</loc>
+  <lastmod>2026-12-29T12:00:00Z</lastmod>
+    <image:image>
+      <image:loc>https://inessilva.me/images/speaking/ines-santos-silva-debativel-2026-1.jpg</image:loc>
+      <image:caption>Debatível 2026, Porto · on stage for the motion with Carlos Soares.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://inessilva.me/images/speaking/ines-santos-silva-debativel-2026-2.jpg</image:loc>
+      <image:caption>Debatível 2026, Porto · the closing poll, 47% for and 53% against.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://inessilva.me/images/speaking/ines-santos-silva-women-and-leadership-2026-1.jpg</image:loc>
+      <image:caption>Women &amp; Leadership 2026, Porto · the room during a panel.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://inessilva.me/images/speaking/ines-santos-silva-women-and-leadership-2026-2.jpg</image:loc>
+      <image:caption>Women &amp; Leadership 2026, Porto · hosting the fireside chat.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://inessilva.me/images/speaking/ines-santos-silva-sim-conference-2026-1.jpg</image:loc>
+      <image:caption>SIM Conference 2026, Porto · moderating a session.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://inessilva.me/images/speaking/ines-santos-silva-sim-conference-2026-2.jpg</image:loc>
+      <image:caption>SIM Conference 2026, Porto · the session from the audience.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://inessilva.me/images/speaking/ines-santos-silva-women-and-wealth-2026-1.jpg</image:loc>
+      <image:caption>Women &amp; Wealth 2026, Porto · the welcome note.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://inessilva.me/images/speaking/ines-santos-silva-women-and-wealth-2026-2.jpg</image:loc>
+      <image:caption>Women &amp; Wealth 2026, Porto · speaking to the room.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://inessilva.me/images/speaking/ines-santos-silva-the-vagina-business-book-presentation-2026-1.jpg</image:loc>
+      <image:caption>The Vagina Business, Lisbon · in conversation with Marina Gerner.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://inessilva.me/images/speaking/ines-santos-silva-the-vagina-business-book-presentation-2026-2.jpg</image:loc>
+      <image:caption>The Vagina Business, Lisbon · speaking at Maze Impact.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://inessilva.me/images/speaking/ines-santos-silva-qsp-summit-2025-1.jpg</image:loc>
+      <image:caption>QSP Summit 2025, Matosinhos · the special session on innovation.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://inessilva.me/images/speaking/ines-santos-silva-qsp-summit-2025-2.jpg</image:loc>
+      <image:caption>QSP Summit 2025, Matosinhos · making the case for innovation.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://inessilva.me/images/speaking/ines-santos-silva-women-and-leadership-2025-1.jpg</image:loc>
+      <image:caption>Women &amp; Leadership 2025, Porto · hosting Panel 2.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://inessilva.me/images/speaking/ines-santos-silva-women-and-leadership-2025-2.jpg</image:loc>
+      <image:caption>Women &amp; Leadership 2025, Porto · the fireside chat.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://inessilva.me/images/speaking/ines-santos-silva-women-and-wealth-2023-1.jpg</image:loc>
+      <image:caption>Women &amp; Wealth 2023, Porto · on stage during the conference.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://inessilva.me/images/speaking/ines-santos-silva-women-and-wealth-2023-2.jpg</image:loc>
+      <image:caption>Women &amp; Wealth 2023, Porto · the fireside chat.</image:caption>
+    </image:image>
+</url>
 <url><loc>https://inessilva.me/salons</loc><lastmod>2026-11-24T18:04:10Z</lastmod></url>
 <url><loc>https://inessilva.me/dispatches</loc><lastmod>2026-11-24T21:00:00Z</lastmod></url>
 <url><loc>https://inessilva.me/ai-and-the-future-of-work</loc><lastmod>2026-12-13T12:00:00Z</lastmod></url>

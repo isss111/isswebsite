@@ -205,3 +205,11 @@ h2.section-break { margin-top: 72px; padding-top: 32px; border-top: 1px solid #e
 .guide-entry .entry-meta { font-size: 13px; color: var(--muted); margin: 0 0 10px; }
 .guide-entry .take { border-left: 3px solid #ddd; padding-left: 12px; color: #444; }
 .guide-entry .sources { margin: 12px 0 0; }
+
+figcaption {
+  margin-top: 6px;
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.4;
+}
+figure.portrait figcaption { max-width: 360px; }
